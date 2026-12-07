@@ -1,0 +1,16 @@
+../Core/Src/main.c:72:5:__io_putchar	1
+../Core/Src/main.c:79:24:micros	1
+../Core/Src/main.c:86:16:DHT_WaitWhile	3
+../Core/Src/main.c:102:12:DHT11_Read	11
+../Core/Src/main.c:137:17:ADC_ReadChannel	1
+../Core/Src/main.c:153:17:Light_Read	2
+../Core/Src/main.c:161:17:Sound_ReadP2P	4
+../Core/Src/main.c:175:6:HAL_GPIO_EXTI_Callback	3
+../Core/Src/main.c:194:5:main	3
+../Core/Src/main.c:266:6:SystemClock_Config	3
+../Core/Src/main.c:313:13:MX_ADC1_Init	3
+../Core/Src/main.c:365:13:MX_TIM2_Init	4
+../Core/Src/main.c:410:13:MX_USART1_UART_Init	2
+../Core/Src/main.c:443:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:476:13:MX_GPIO_Init	1
+../Core/Src/main.c:538:6:Error_Handler	1
